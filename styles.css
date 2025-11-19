@@ -1,0 +1,79 @@
+/*Reset*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/*Top Header*/
+.top-bar{
+    background-color: #ffc4d6;
+    color: white;
+    padding:15px;
+    text-align: center;
+}
+/*Tabs Navigation*/
+.tabs{
+    display:flex;
+    justify-content: space-around;
+    background: white                                                                  ;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+}
+.tabs .active{
+    border-bottom: 2px solid #ccc;
+    color: #ccc;
+}
+
+/*Content Wrapper*/
+.menu-container{
+    margin: 15px 0 10px;
+    color: #ffffff;
+}
+/* Section headings */
+.menu-section h2{
+    margin: 15px 0 10px;
+    color: #333333; ;
+}
+/* Each item layout*/
+.menu-item{
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+.menu-item:hover{
+    background: #fff5ef;
+    transform: scale(1.02);
+    box-shadow: 0 4px 10px rgba(red, green, blue, alpha);
+}
+.menu-item img{
+width: 70px;
+height: 70px;
+border-radius: 8px;
+object-fit: cover;
+margin-right: 10px;
+}
+.menu-item:hover img{
+    transform: scale(1.08);
+}
+.item-info{
+    flex:1;
+}
+.item-info h3{
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.item-info p{
+font-size: 12px;
+color: gray;
+}
+.price{
+    color: #ff5a7a;
+    font-weight: bold;
+}
